@@ -518,21 +518,17 @@ a{color:var(--brand);text-underline-offset:3px}
   overflow:visible;
   position:relative;
 }
-.review-hero-cutout{
+.review-hero-photo{
   align-self:center;
+  aspect-ratio:3/2;
+  border-radius:18px;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
   display:block;
   height:auto;
-  margin-left:-2%;
-  max-width:none;
-  width:106%;
-  -webkit-mask-composite:source-in;
-  -webkit-mask-image:
-    linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%),
-    linear-gradient(180deg,transparent 0%,#000 20%,#000 100%);
-  mask-composite:intersect;
-  mask-image:
-    linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%),
-    linear-gradient(180deg,transparent 0%,#000 20%,#000 100%);
+  margin:28px 0 44px;
+  object-fit:cover;
+  object-position:50% 62%;
+  width:100%;
 }
 .review-hero-copy{padding:20px 0 24px}
 .review-hero h1{
@@ -607,13 +603,8 @@ a{color:var(--brand);text-underline-offset:3px}
 @media(max-width:850px){
   .review-hero{padding-top:24px}
   .review-hero-grid{gap:0;grid-template-columns:1fr;min-height:0}
-  .review-hero-visual{margin:2px -20px 0;min-height:0;order:0}
-  .review-hero-cutout{
-    margin:0 auto;
-    width:min(112%,760px);
-    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 3%,#000 97%,transparent 100%);
-    mask-image:linear-gradient(90deg,transparent 0%,#000 3%,#000 97%,transparent 100%);
-  }
+  .review-hero-visual{margin:2px 0 0;min-height:0;order:0}
+  .review-hero-photo{margin:18px auto 28px;max-width:760px}
   .review-hero-copy{order:1;padding:4px 0 52px;text-align:center}
   .review-hero h1{font-size:clamp(2.65rem,9vw,4rem);margin-inline:auto;max-width:620px}
   .review-hero-copy>p{font-size:16px;margin:20px auto 0;max-width:590px}
@@ -631,8 +622,8 @@ a{color:var(--brand);text-underline-offset:3px}
 @media(max-width:620px){
   .review-hero{padding:19px 0 0}
   .review-hero .review-breadcrumb{font-size:13px}
-  .review-hero-visual{margin:8px -20px 0}
-  .review-hero-cutout{margin-left:-1%;width:110%}
+  .review-hero-visual{margin:8px 0 0}
+  .review-hero-photo{border-radius:14px;margin:12px 0 24px}
   .review-hero-copy{padding:2px 0 44px;text-align:left}
   .review-hero h1{font-size:clamp(2.25rem,10.5vw,2.85rem);margin-inline:0}
   .review-hero-copy>p{font-size:15px;line-height:1.6;margin-inline:0}

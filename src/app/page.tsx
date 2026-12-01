@@ -47,11 +47,11 @@ export default async function ReviewsPage({searchParams}: Props) {
             <div className="review-hero-grid">
               <div className="review-hero-visual">
                 <Image
-                  className="review-hero-cutout"
-                  src="/reviews/images/highlights-team-van-hero-v3.png"
-                  alt="A HighlightsChicago electrician speaking with a customer beside a service van"
-                  width={1678}
-                  height={937}
+                  className="review-hero-photo"
+                  src="/reviews/images/van-highlights-side.webp"
+                  alt="Highlights Chicago service van in its blue and green wrap, parked on a Chicago street"
+                  width={1600}
+                  height={1200}
                   priority
                   sizes="(max-width: 850px) 100vw, 58vw"
                 />

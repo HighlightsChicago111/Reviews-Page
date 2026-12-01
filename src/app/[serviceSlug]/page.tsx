@@ -42,7 +42,7 @@ export default async function ServiceReviewsPage({params}: Props) {
       <CollectionHeader />
       <main>
         <section className="review-detail-hero">
-          <Image className="review-hero-image" src="/reviews/images/reviews/highlight-chicago-main.webp" alt="" fill priority sizes="100vw" aria-hidden="true" />
+          <Image className="review-hero-image" src="/reviews/images/van-highlights-front.webp" alt="" fill priority sizes="100vw" aria-hidden="true" />
           <div className="collection-wrap">
             <nav className="review-breadcrumb" aria-label="Breadcrumb"><a href="https://www.highlightschicago.com/">Home</a><span>/</span><Link href="/">Reviews</Link><span>/</span><strong>{page.serviceName}</strong></nav>
             <p className="collection-hero-kicker">Google reviews by equipment</p>
